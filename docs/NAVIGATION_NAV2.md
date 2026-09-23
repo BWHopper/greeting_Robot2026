@@ -1,0 +1,1 @@
+![Nav2](figures/nav2_system_overview.png)
