@@ -1,4 +1,4 @@
-# 🏆 Tennessee Tech IGVC Autonomous Vehicle Platform
+
 
 This repository contains the **autonomous ground vehicle software stack** developed at **Tennessee Technological University** for the **Intelligent Ground Vehicle Competition (IGVC)**.
 
